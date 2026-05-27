@@ -1,0 +1,10 @@
+apple
+dog
+cat
+house
+car
+book
+table
+chair
+window
+door
